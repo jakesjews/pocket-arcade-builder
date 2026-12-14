@@ -1,0 +1,5 @@
+{
+  "name": "Pocket Arcade Builder",
+  "description": "Check and build arcade ROMs for supported bazset and EmDav cores from existing Pocket images and your own MAME ZIPs. Place inputs in Assets/arcade-import. Offline, with SHA-256 verification and optional backed-up repairs.",
+  "allowed_hosts": []
+}
